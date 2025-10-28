@@ -1,0 +1,32 @@
+{
+  "name": "BandLab",
+  "urlMatch": [
+    "bandlab.com"
+  ],
+  "detectors": [
+    {
+      "type": "css",
+      "selector": "div[role='dialog']"
+    }
+  ],
+  "actions": [
+    {
+      "type": "click",
+      "selector": "button:contains('Manage options')"
+    },
+    {
+      "type": "wait",
+      "milliseconds": 800
+    },
+    {
+      "type": "click",
+      "selector": "button:contains('Reject all')"
+    }
+  ],
+  "fallbackActions": [
+    {
+      "type": "click",
+      "selector": "button:contains('Consent')"
+    }
+  ]
+}
