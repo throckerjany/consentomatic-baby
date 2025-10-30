@@ -1,0 +1,24 @@
+{
+  "name": "TwoPlayerGames",
+  "urlMatch": [
+    "twoplayergames.org"
+  ],
+  "detectors": [
+    {
+      "type": "css",
+      "selector": "div[role='dialog'], .cookie-banner"
+    }
+  ],
+  "actions": [
+    {
+      "type": "click",
+      "selector": "button:contains('Reject'), button:contains('Decline')"
+    }
+  ],
+  "fallbackActions": [
+    {
+      "type": "click",
+      "selector": "button:contains('Accept'), button:contains('Consent')"
+    }
+  ]
+}
